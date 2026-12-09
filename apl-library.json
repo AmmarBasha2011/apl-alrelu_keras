@@ -1,20 +1,20 @@
 {
-  "name": "alrelu_keras",
-  "package": "alrelu-keras",
-  "version": "1.0.0",
-  "title": "مكتبة alrelu_keras — مكتبة alrelu_keras للغة APL للغة APL",
-  "description": "مكتبة alrelu_keras للغة APL. كلمات عربية للغة APL تلف حزمة alrelu_keras.",
-  "entry": "alrelu_keras_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "alrelu-keras"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "alrelu_keras"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-alrelu_keras"
+ "name": "alrelu_keras",
+ "package": "alrelu-keras",
+ "version": "1.0.0",
+ "title": "مكتبة alrelu_keras للغة APL",
+ "description": "مكتبة alrelu_keras للغة APL. كلمات عربية للغة APL تلف حزمة alrelu_keras.",
+ "entry": "alrelu_keras_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "alrelu-keras"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "alrelu_keras"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-alrelu_keras"
 }
